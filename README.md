@@ -53,6 +53,7 @@ I am interested in combining software engineering with modern AI capabilities to
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 18, 2026: created a branch in [IsmaelFarah88/IFManager](https://github.com/IsmaelFarah88/IFManager).
 - Dec 5, 2026: pushed 1 commit to [IsmaelFarah88/tahrer](https://github.com/IsmaelFarah88/tahrer).
 <!-- AUTO:ACTIVITY:END -->
 
